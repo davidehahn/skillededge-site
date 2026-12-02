@@ -1,23 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://skillededge.io/</loc></url>
-  <url><loc>https://skillededge.io/services/</loc></url>
-  <url><loc>https://skillededge.io/distribution/</loc></url>
-  <url><loc>https://skillededge.io/consultants/</loc></url>
-  <url><loc>https://skillededge.io/workspace/</loc></url>
-  <url><loc>https://skillededge.io/elec/</loc></url>
-  <url><loc>https://skillededge.io/cnc/</loc></url>
-  <url><loc>https://skillededge.io/3pl/</loc></url>
-  <url><loc>https://skillededge.io/3pl/profit-leak-detector/</loc></url>
-  <url><loc>https://skillededge.io/PLToolkit/</loc></url>
-  <url><loc>https://skillededge.io/card-optimizer/</loc></url>
-  <url><loc>https://skillededge.io/cncvault/</loc></url>
-  <url><loc>https://skillededge.io/cncvault/profit-leak-detector/</loc></url>
-  <url><loc>https://skillededge.io/chatbot/</loc></url>
-  <url><loc>https://skillededge.io/datadashboard/</loc></url>
-  <url><loc>https://skillededge.io/privacy/</loc></url>
-  <url><loc>https://skillededge.io/profit-leak-detector/</loc></url>
-  <url><loc>https://skillededge.io/security/</loc></url>
-  <url><loc>https://skillededge.io/tradevault/</loc></url>
-  <url><loc>https://skillededge.io/tradevault/profitleakdetector/</loc></url>
+  <url><loc>https://www.skillededge.io/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.skillededge.io/services/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.skillededge.io/invoice-follow-up/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://www.skillededge.io/datadashboard/</loc></url>
+  <url><loc>https://www.skillededge.io/security/</loc></url>
+  <url><loc>https://www.skillededge.io/privacy/</loc></url>
 </urlset>
