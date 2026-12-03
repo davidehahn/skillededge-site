@@ -16,6 +16,9 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HowTo","name":"Automate overdue invoice follow-up in Microsoft 365","description":"A scheduled Power Automate flow reads open invoices from Excel Online, sends tiered Outlook reminders, skips disputed invoices, logs each reminder and emails the owner a daily summary. Demo built on fictional sample data.","tool":[{"@type":"HowToTool","name":"Power Automate"},{"@type":"HowToTool","name":"Excel Online"},{"@type":"HowToTool","name":"Outlook"}],"step":[{"@type":"HowToStep","name":"Trigger","text":"Run the flow every weekday at 8:00 AM and read the Invoices table."},{"@type":"HowToStep","name":"Overdue rules","text":"Remind open invoices past due, with Friendly, Firm or Final tone by days past due, at most once every 7 days per invoice."},{"@type":"HowToStep","name":"Review","text":"Email the owner a summary after each run; optionally hold Final notices for approval."},{"@type":"HowToStep","name":"Exceptions","text":"Skip paid, not-yet-due and disputed invoices; long-overdue accounts go to a person per the collections SOP."},{"@type":"HowToStep","name":"Log","text":"Write the reminder count and last reminder date back to each invoice row."}],"publisher":{"@type":"Organization","name":"Skilled Edge Group LLC","url":"https://www.skillededge.io/"}}
 </script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does this need new software?", "acceptedAnswer": {"@type": "Answer", "text": "No. It uses Excel Online, Outlook and Power Automate, which come with most Microsoft 365 business plans. Your IT provider grants access at onboarding."}}, {"@type": "Question", "name": "Who sends the emails?", "acceptedAnswer": {"@type": "Answer", "text": "A mailbox you choose, such as your AR or office address. Customers see a normal email from your company."}}, {"@type": "Question", "name": "What if our invoices live in accounting software?", "acceptedAnswer": {"@type": "Answer", "text": "We start from an export or a shared workbook your team already keeps. Connecting directly to an accounting system is scoped case by case."}}, {"@type": "Question", "name": "Can I approve reminders before they go out?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The owner gets a summary after every run, and Final notices can be held for approval before they send. You can start with approval on and turn it off once you trust the wording."}}, {"@type": "Question", "name": "What happens with disputed or very old invoices?", "acceptedAnswer": {"@type": "Answer", "text": "Paid, not-yet-due and disputed invoices are skipped. Accounts past the Final stage go to a person on your team under your collections process, not to another automated email."}}, {"@type": "Question", "name": "How long does setup take?", "acceptedAnswer": {"@type": "Answer", "text": "About 10 days for the build, counted from the day your IT provider grants full access. Access is checked on day one so nothing stalls mid-build."}}, {"@type": "Question", "name": "Who owns the automation?", "acceptedAnswer": {"@type": "Answer", "text": "You do. It runs in your own Microsoft 365 account, and everything we build stays with you if the engagement ends."}}, {"@type": "Question", "name": "Where does this fit in an engagement?", "acceptedAnswer": {"@type": "Answer", "text": "Invoice follow-up is a common first build for a fractional AI & automation lead engagement. Other first builds include quote follow-up, job and customer intake, weekly KPI reporting and new-hire onboarding. See what we build."}}]}
+</script>
 <style>
 :root{--navy:#0F1E2E;--navy-mid:#162436;--orange:#E8600A;--orange-light:rgba(232,96,10,0.10);--orange-glow:rgba(232,96,10,0.20);--white:#FFFFFF;--off-white:#F5F7FA;--border:#D4DAE2;--border-dark:rgba(255,255,255,0.10);--text:#1A202C;--mute:#4A5568;--mono:'IBM Plex Mono',monospace;--sans:'Inter',-apple-system,sans-serif}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -135,12 +138,13 @@ a{text-decoration:none;color:inherit}
   <ul class="nav-links">
     <li><a href="/#offer">Fractional AI lead</a></li>
     <li><a href="/services/">What we build</a></li>
+    <li><a href="/guides/">Guides</a></li>
     <li><a href="https://calendly.com/davidehahn/15min" target="_blank" rel="noopener" class="nav-cta">Talk to us &rarr;</a></li>
   </ul>
 </nav>
 <section class="hero">
   <div class="hero-inner">
-    <div class="hero-eyebrow">Demo walkthrough · Microsoft 365 · Sample data</div>
+    <div class="hero-eyebrow"><a href="/guides/" style="color:inherit">Guides</a> · Guide 1 · Microsoft 365 · Sample data</div>
     <h1>Overdue invoice follow-up,<br><span class="hl">automated in Microsoft 365.</span></h1>
     <p class="hero-sub">This is the first automation we typically build for owner-run trade shops and distributors. It runs in Power Automate, reads your open invoices from an Excel workbook, emails reminders through Outlook on a fixed schedule, skips disputed invoices, logs every reminder and sends the owner a daily summary. Everything below uses a fictional sample company, Ridgeline.</p>
     <div class="hero-actions">
@@ -199,6 +203,14 @@ a{text-decoration:none;color:inherit}
       <p>A mailbox you choose, such as your AR or office address. Customers see a normal email from your company.</p>
       <h3>What if our invoices live in accounting software?</h3>
       <p>We start from an export or a shared workbook your team already keeps. Connecting directly to an accounting system is scoped case by case.</p>
+      <h3>Can I approve reminders before they go out?</h3>
+      <p>Yes. The owner gets a summary after every run, and Final notices can be held for approval before they send. You can start with approval on and turn it off once you trust the wording.</p>
+      <h3>What happens with disputed or very old invoices?</h3>
+      <p>Paid, not-yet-due and disputed invoices are skipped. Accounts past the Final stage go to a person on your team under your collections process, not to another automated email.</p>
+      <h3>How long does setup take?</h3>
+      <p>About 10 days for the build, counted from the day your IT provider grants full access. Access is checked on day one so nothing stalls mid-build.</p>
+      <h3>Who owns the automation?</h3>
+      <p>You do. It runs in your own Microsoft 365 account, and everything we build stays with you if the engagement ends.</p>
       <h3>Where does this fit in an engagement?</h3>
       <p>Invoice follow-up is a common first build for a <a href="/">fractional AI &amp; automation lead</a> engagement. Other first builds include quote follow-up, job and customer intake, weekly KPI reporting and new-hire onboarding. <a href="/services/">See what we build</a>.</p>
     </div>
@@ -221,7 +233,8 @@ a{text-decoration:none;color:inherit}
       <ul class="footer-links">
         <li><a href="/#offer">How it works</a></li>
         <li><a href="/services/">What we build</a></li>
-        <li><a href="/invoice-follow-up/">Invoice follow-up demo</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/invoice-follow-up/">Invoice follow-up guide</a></li>
         <li><a href="/datadashboard/">Sample KPI snapshot</a></li>
       </ul></div>
     <div><div class="footer-h">Company</div>
